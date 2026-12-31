@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Veri ve üretilen dosyalar (büyük veya lisanslı; depoya konmaz)
+data/raw/*
+!data/raw/README.md
+data/occupations.json
+models/
+reports/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+prototype/node_modules/
+*.tsbuildinfo
+
+# Diğer
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
